@@ -14,6 +14,21 @@ Use it when you need a practical pickup list, proofing log, or Reaper marker fil
 6. Review the logged issues.
 7. Download the Reaper CSV, Reaper ZIP, or raw log CSV before closing the page.
 
+## Synced Chapter Proofer
+
+The hosted Proofer also includes an experimental synced chapter mode behind the password gate.
+
+Use this mode after creating the heavy analysis files locally on your Mac. The hosted page does not run Whisper, WhisperX, or faster-whisper.
+
+Upload:
+
+- the rendered chapter audio
+- the book or chapter HTML
+- the chapter timing JSON from Script Sync alignment
+- optionally, the chapter `.detect.json` misread detection file
+
+The top half of the embedded phone-sized view plays the uploaded audio and follows the script word by word. If a detection JSON is uploaded, suspected misreads are underlined in red. The bottom half keeps the usual Proofer pickup buttons and exports the same Reaper-compatible CSV format.
+
 ## Audio Files
 
 Proofer is designed for browser-playable audio. MP3 and WAV are the safest choices.
