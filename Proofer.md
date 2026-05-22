@@ -18,7 +18,7 @@ Use it when you need a practical pickup list, proofing log, or Reaper marker fil
 
 The hosted Proofer also includes an experimental synced chapter mode behind the password gate.
 
-Use this mode after creating the heavy analysis files locally on your Mac. The hosted page does not run Whisper, WhisperX, or faster-whisper.
+Use this mode after creating the heavy analysis files locally on your Mac. The hosted page does not run Whisper, WhisperX, faster-whisper, or local Whisper/MPS detection.
 
 Upload:
 
