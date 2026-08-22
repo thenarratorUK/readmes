@@ -18,7 +18,7 @@ Open it at [apps.thenarrator.co.uk/converter](https://apps.thenarrator.co.uk/con
 | --- | --- |
 | PDF | DOCX, EPUB, or DOCX and EPUB |
 | Radio-play formatted DOCX | Fountain |
-| Other DOCX | PDF or EPUB |
+| Other DOCX | Quote-corrected DOCX, PDF, or EPUB |
 | Fountain | Radio Play DOCX or Radio Play PDF |
 | TXT with recognisable Fountain structure | Radio Play DOCX or Radio Play PDF |
 
@@ -29,7 +29,9 @@ If you choose `DOCX and EPUB` for a PDF, the converted files have separate downl
 When you upload a DOCX, Converter checks it automatically.
 
 - A DOCX with the radio-play styles or matching dialogue and indentation structure is treated as a radio play and can be converted to Fountain.
-- Other DOCX files are treated as ordinary documents and can be converted to PDF or EPUB.
+- Other DOCX files are treated as ordinary documents and can be downloaded as a quote-corrected DOCX or converted to PDF or EPUB.
+
+For an ordinary DOCX, all three outputs correct British outer single quotation marks to double smart quotation marks. Apostrophes in words and leading contractions are preserved. Nested quotations are changed from double to single quotation marks where the document is detected as British style.
 
 When you upload TXT, Converter checks for recognisable Fountain structure before offering radio-play output. Fountain files are also checked to make sure they contain readable script content.
 
@@ -51,6 +53,8 @@ The DOCX output includes named radio-play styles, which allows Converter to reco
 ## PDF To DOCX: What To Expect
 
 PDF conversion is useful, but it is never magic. A PDF is built around page layout rather than clean document structure, so the converted DOCX may need manual tidying.
+
+The resulting DOCX also receives the same British-to-double quote correction used for an uploaded ordinary DOCX.
 
 Check especially for:
 
