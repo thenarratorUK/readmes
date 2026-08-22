@@ -1,39 +1,56 @@
 # Converter
 
-Converter turns manuscript files into more useful working formats. It can convert PDF to DOCX, DOCX to EPUB, or PDF to DOCX and then EPUB.
+Converter turns PDF, DOCX, Fountain, and Fountain-formatted TXT files into useful working formats. Upload one document and the app will show the output choices that apply to it.
 
-Use it when you need an editable manuscript, a rough EPUB, or a cleaner file to prepare for another workflow.
+Open it at [apps.thenarrator.co.uk/converter](https://apps.thenarrator.co.uk/converter).
 
 ## Quick Start
 
-1. Upload a PDF or DOCX file.
-2. If you want an EPUB, enter the title and author.
-3. Add a cover image if you want one.
+1. Upload a PDF, DOCX, Fountain, or TXT file.
+2. Choose an available output format.
+3. If you choose EPUB, enter the title and author and optionally add a cover image.
 4. Click `Convert`.
-5. Download every output file you need before closing the page.
+5. Download every output you need before closing the page.
 
-## What You Can Upload
+## Which Formats Are Offered?
 
-Converter accepts:
+| What you upload | What Converter offers |
+| --- | --- |
+| PDF | DOCX, EPUB, or DOCX and EPUB |
+| Radio-play formatted DOCX | Fountain |
+| Other DOCX | PDF or EPUB |
+| Fountain | Radio Play DOCX or Radio Play PDF |
+| TXT with recognisable Fountain structure | Radio Play DOCX or Radio Play PDF |
 
-- PDF files
-- DOCX files
+If you choose `DOCX and EPUB` for a PDF, the converted files have separate download buttons.
 
-For EPUB covers, use a normal image file such as PNG or JPEG.
+## Radio-Play Detection
 
-## What You Can Download
+When you upload a DOCX, Converter checks it automatically.
 
-Depending on what you upload, Converter can produce:
+- A DOCX with the radio-play styles or matching dialogue and indentation structure is treated as a radio play and can be converted to Fountain.
+- Other DOCX files are treated as ordinary documents and can be converted to PDF or EPUB.
 
-- a DOCX made from a PDF
-- an EPUB made from a DOCX
-- an EPUB made after first converting a PDF to DOCX
+When you upload TXT, Converter checks for recognisable Fountain structure before offering radio-play output. Fountain files are also checked to make sure they contain readable script content.
 
-If you upload a PDF and need both an editable document and an EPUB, download both outputs.
+## Fountain To Radio Play
+
+Radio Play DOCX and Radio Play PDF use the same script model. It recognises common Fountain elements including:
+
+- title-page details
+- scene headings
+- character cues and dialogue
+- action and technical directions
+- transitions and centred text
+- lyrics
+- page breaks
+- bold and italic text
+
+The DOCX output includes named radio-play styles, which allows Converter to recognise it if you later upload it for conversion back to Fountain.
 
 ## PDF To DOCX: What To Expect
 
-PDF conversion is useful, but it is never magic. A PDF is built around page layout, not clean document structure, so the converted DOCX may need manual tidying.
+PDF conversion is useful, but it is never magic. A PDF is built around page layout rather than clean document structure, so the converted DOCX may need manual tidying.
 
 Check especially for:
 
@@ -46,11 +63,25 @@ Check especially for:
 - unusual fonts
 - scanned or image-only pages
 
-If the PDF is only scanned images, conversion may fail or produce very little usable text unless the server has suitable OCR support.
+If the PDF contains only scanned images, conversion may fail or produce very little usable text unless suitable OCR has already been applied.
+
+## DOCX To PDF: What To Expect
+
+The PDF is a readable working conversion. It preserves the main paragraph flow and common formatting, but complex Word layouts may not reproduce exactly.
+
+Check documents containing:
+
+- tables or columns
+- floating images
+- text boxes
+- unusual fonts
+- complicated page furniture
+
+No paid PDF-conversion licence is involved; the app uses an open-source BSD-licensed PDF toolkit.
 
 ## DOCX To EPUB: What To Expect
 
-The EPUB output is a practical EPUB 3 file. It aims to preserve the main text flow, plus common inline formatting such as bold and italics.
+The EPUB output is a practical EPUB 3 file. It aims to preserve the main text flow plus common inline formatting such as bold and italics.
 
 Chapter splitting works best when the DOCX uses clear headings. Converter also recognises common chapter labels such as:
 
@@ -63,6 +94,15 @@ Chapter splitting works best when the DOCX uses clear headings. Converter also r
 
 Always open and check the EPUB afterwards, especially if the manuscript has unusual chapter titles or inconsistent styles.
 
+## If Something Goes Wrong
+
+- If PDF-to-DOCX conversion fails, check whether the PDF text can be selected. Scanned pages may need OCR first.
+- If a radio-play DOCX is offered as an ordinary DOCX, check that it still has its `Radio ...` styles or the expected dialogue and indentation layout.
+- If a TXT file is rejected, save it as UTF-8 and check that it contains recognisable Fountain structure.
+- If a DOCX-to-PDF result loses complex layout, use Word or another full document-layout application for the final PDF.
+- If EPUB chapters split badly, fix the heading styles in the DOCX and convert again.
+- If an EPUB cover does not appear, try a PNG or JPEG with a simple filename.
+
 ## Safe Working Habit
 
 1. Keep the original file.
@@ -70,13 +110,4 @@ Always open and check the EPUB afterwards, especially if the manuscript has unus
 3. Open the converted file and check it.
 4. Only use the converted file once you are happy it has not lost anything important.
 
-## If Something Goes Wrong
-
-- If PDF conversion fails, try opening the PDF locally and checking whether the text can be selected.
-- If the DOCX looks messy, clean the DOCX manually before making an EPUB.
-- If chapters split badly, fix the heading styles in the DOCX and convert again.
-- If the EPUB cover does not appear, try a PNG or JPEG with a simple filename.
-
-## What Converter Is Not
-
-Converter is not a final proofreading tool, layout designer, or commercial EPUB validator. Treat its output as a useful working file that still deserves a human check.
+Converter does not modify the uploaded original. It is a working-format converter, not a final proofreading tool, page-layout application, or commercial EPUB validator.
