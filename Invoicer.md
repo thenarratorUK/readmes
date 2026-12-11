@@ -16,6 +16,13 @@ Use it when you need to create a freelance or small-business invoice without reb
 8. Download the PDF.
 9. Open the downloaded PDF and check it before sending it.
 
+## From A CRM Job
+
+If you use the connected CRM, **Create invoice — review in Invoicer** can prefill the client,
+description, total fee, currency and reference. Check these details and complete
+the usual preview/export workflow. The resulting invoice links back to the job
+and the existing CRM payment follow-up.
+
 ## Restoring From A Previous Invoice
 
 PDFs made by Invoicer contain hidden restore data. If you upload one of those PDFs, the app can use it to pre-fill a new invoice.
